@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSHealthShareUsageDescription</key>
+    <string>需要访问您的心率数据以检测冲浪活动</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>需要保存您的冲浪运动数据到健康应用</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>需要访问您的位置以记录冲浪轨迹和检测浪况</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>需要持续访问位置以追踪冲浪活动</string>
+</dict>
+</plist>
